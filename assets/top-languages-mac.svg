@@ -8,10 +8,10 @@
   <text x="425" y="21" fill="#C084FC" font-family="'Courier New', monospace" font-size="12" font-weight="bold" text-anchor="middle">Top_Languages.app ｜ 使用言語</text>
   <g font-family="'Courier New', monospace" font-size="13" font-weight="bold">
     <text x="40" y="68" fill="#DDD6FE">Jupyter Notebook</text>
-    <text x="810" y="68" fill="#F0ABFC" text-anchor="end">74%</text>
+    <text x="810" y="68" fill="#F0ABFC" text-anchor="end">73%</text>
     <rect x="200" y="76" width="610" height="10" fill="#231934" rx="3" />
-    <rect x="200" y="76" width="451" fill="#E0AAFF" height="10" rx="3">
-      <animate attributeName="width" values="0;451;451;0" keyTimes="0;0.4;0.6;1" dur="6s" begin="-0.0s" repeatCount="indefinite" />
+    <rect x="200" y="76" width="445" fill="#E0AAFF" height="10" rx="3">
+      <animate attributeName="width" values="0;445;445;0" keyTimes="0;0.4;0.6;1" dur="6s" begin="-0.0s" repeatCount="indefinite" />
     </rect>
     <text x="40" y="108" fill="#DDD6FE">CSS</text>
     <text x="810" y="108" fill="#F0ABFC" text-anchor="end">19%</text>
@@ -26,10 +26,10 @@
       <animate attributeName="width" values="0;18;18;0" keyTimes="0;0.4;0.6;1" dur="6s" begin="-1.0s" repeatCount="indefinite" />
     </rect>
     <text x="40" y="188" fill="#DDD6FE">HTML</text>
-    <text x="810" y="188" fill="#F0ABFC" text-anchor="end">2%</text>
+    <text x="810" y="188" fill="#F0ABFC" text-anchor="end">3%</text>
     <rect x="200" y="196" width="610" height="10" fill="#231934" rx="3" />
-    <rect x="200" y="196" width="12" fill="#8B5CF6" height="10" rx="3">
-      <animate attributeName="width" values="0;12;12;0" keyTimes="0;0.4;0.6;1" dur="6s" begin="-1.5s" repeatCount="indefinite" />
+    <rect x="200" y="196" width="18" fill="#8B5CF6" height="10" rx="3">
+      <animate attributeName="width" values="0;18;18;0" keyTimes="0;0.4;0.6;1" dur="6s" begin="-1.5s" repeatCount="indefinite" />
     </rect>
   </g>
 </svg>
